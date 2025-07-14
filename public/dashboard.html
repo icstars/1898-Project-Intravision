@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Align Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+  <body class="bg-font-sans">
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamburger Menu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+<body class="bg-red-700">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-600 text-white p-4">
+    <div class="flex justify-between items-center">
+      <h1 class="text-lg font-bold">Align</h1>
+      <!-- Sidebar Toggle Button -->
+<button id="toggleSidebar" class="text-blue-600 hover:text-blue-800 md:hidden">
+  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+       viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+    <path stroke-linecap="round" stroke-linejoin="round"
+          d="M4 6h16M4 12h16M4 18h16" />
+  </svg>
+</button>
+
+
+      <!-- Hamburger Button -->
+      <button id="menu-toggle" class="md:hidden focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="#" class="hover:underline">Home</a></li>
+        <li><a href="#" class="hover:underline">About</a></li>
+        <li><a href="#" class="hover:underline">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Mobile Menu -->
+    <ul id="mobile-menu" class="hidden flex-col space-y-2 mt-4 md:hidden">
+      <li><a href="#" class="hover:underline block">Home</a></li>
+      <li><a href="#" class="hover:underline block">About</a></li>
+      <li><a href="#" class="hover:underline block">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Toggle Script -->
+  <script>
+    const toggleBtn = document.getElementById('menu-toggle');
+    const menu = document.getElementById('mobile-menu');
+
+    toggleBtn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+    </script>
+  </body>
+</html>
+
+    <!-- Layout Container -->
+    <div class="min-h-screen flex">
+
+      <!-- Sidebar Wrapper -->
+<div id="sidebar" class="w-64 transition-all duration-300 bg-gradient-to-r from-blue-400 via-blue-200 to-blue-300">
+  <div class="p-6">
+    <h2 class="text-xl font-bold text-black">Burns and McDonald</h2>
+  </div>
+  <nav class="px-6 space-y-2">
+    <a href="#" class="block py-2 px-3 rounded hover:bg-blue-100 text-gray-700">🏠 Home</a>
+    <a href="#" class="block py-2 px-3 rounded hover:bg-blue-100 text-gray-700">📊 Org OKR's</a>
+    <a href="#" class="block py-2 px-3 rounded hover:bg-blue-100 text-gray-700">📁 My OKR's</a>
+    <a href="#" class="block py-2 px-3 rounded hover:bg-blue-100 text-gray-700">👤 Team</a>
+    <a href="#" class="block py-2 px-3 rounded hover:bg-blue-100 text-gray-700">⚙️ Settings</a>
+    <a href="#" class="block py-2 px-3 rounded hover:bg-blue-100 text-gray-700">Logout</a>
+  </nav>
+</div>
+
+</button>
+
+      <!-- Main Content -->
+      <div class="flex-1 flex flex-col">
+
+        <!-- Topbar -->
+        <header class="bg-blue-100 shadow px-6 py-4 flex justify-between items-center">
+          <h1 class="text-xl font-semibold text-gray-800">Overview</h1>
+          <div class="flex items-center gap-4">
+            <input type="text" placeholder="Search..." class="border rounded px-3 py-1 text-sm" />
+            <div class="w-10 h-10 bg-gray-300 rounded-full"></div>
+            <!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Notification Button -->
+<div class="relative inline-block">
+  <button class="relative p-2 bg-white rounded-full shadow-md hover:bg-gray-100">
+    <!-- Heroicons Bell Icon -->
+    <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" stroke-width="2"
+         viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path stroke-linecap="round" stroke-linejoin="round"
+            d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 
+               6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 
+               6 8.388 6 11v3.159c0 .538-.214 1.055-.595 
+               1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9">
+      </path>
+    </svg>
+
+    <!-- Notification Badge -->
+    <span
+      class="absolute top-0 right-0 inline-flex items-center justify-center px-1 text-xs font-bold leading-none text-white transform translate-x-1/2 -translate-y-1/2 bg-red-500 rounded-full">
+      3
+    </span>
+  </button>
+</div>
+          </div>
+        </header>
+
+        <!-- Content -->
+        <main class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+  <!-- Card 1 -->
+  <div class="bg-green-300 p-4 rounded shadow">
+    <h3 class="text-lg font-sans mb-2">On Track</h3>
+    <p class="text-3xl font-bold text-black-600">1,248</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="bg-red-300 p-4 rounded shadow">
+    <h3 class="text-lg font-sans mb-2">At Risk</h3>
+    <p class="text-3xl font-bold text-black-600">$12,830</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="bg-yellow-300 p-4 rounded shadow">
+    <h3 class="text-lg font-sans mb-2">Not Started</h3>
+    <p class="text-3xl font-bold text-black-600">23</p>
+  </div>
+
+ <!-- Pie Chart Row: span all columns and center -->
+  <div class="col-span-1 md:col-span-3 flex justify-center items-center mt-10">
+    <div class="bg-white shadow-lg rounded-xl p-6 w-96 text-center">
+      <h2 class="text-xl font-bold mb-4">Tasks Progress</h2>
+      <canvas id="pieChart" class="mx-auto"></canvas>
+    </div>
+  </div>
+</main>
+
+<!-- Chart.js Script -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+  const ctx = document.getElementById('pieChart').getContext('2d');
+  new Chart(ctx, {
+    type: 'pie',
+    data: {
+      labels: ['Completed', 'In Progress', 'Pending'],
+      datasets: [{
+        data: [50, 30, 20],
+        backgroundColor: ['#34d399', '#60a5fa', '#facc15'],
+      }]
+    }
+  });
+</script>
+ <!--Nav Bar-->
+  <nav class="w-full bg-blue-900 text-white p-4 flex justify-between items-center">
+  <h1 class="text-xl font-bold">My Dashboard</h1>
+  <div class="flex space-x-6">
+    <div className="flex space-x-4">
+  <button
+    onClick={handleExportToExcel}
+    className="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700"
+  >
+    Export to Excel
+  </button>
+  <button
+    onClick={handleExportToPowerPoint}
+    className="bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700"
+  >
+    Export to PowerPoint
+  </button>
+</div>
+    </div> 
